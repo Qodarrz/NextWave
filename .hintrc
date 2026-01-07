@@ -1,0 +1,12 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/aria": "off",
+    "axe/forms": "off",
+    "axe/name-role-value": "off",
+    "typescript-config/strict": "off",
+    "typescript-config/is-valid": "off"
+  }
+}
